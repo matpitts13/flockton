@@ -4,8 +4,6 @@
 /pigeonslip/*    https://pigeonslip.ravenburst.com/:splat 302
 /thankfinch      https://thankfinch.ravenburst.com/       302
 /thankfinch/*    https://thankfinch.ravenburst.com/:splat 302
-/robin           https://thankfinch.ravenburst.com/       302
-/robin/*         https://thankfinch.ravenburst.com/:splat 302
 /wrenslip        https://wrenslip.ravenburst.com/         302
 /wrenslip/*      https://wrenslip.ravenburst.com/:splat   302
 /sparrowtag      https://sparrowtag.ravenburst.com/       302
