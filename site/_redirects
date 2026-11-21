@@ -8,3 +8,5 @@
 /wrenslip/*      https://wrenslip.ravenburst.com/:splat   302
 /sparrowtag      https://sparrowtag.ravenburst.com/       302
 /sparrowtag/*    https://sparrowtag.ravenburst.com/:splat 302
+/canarycontents   https://canarycontents.ravenburst.com/       302
+/canarycontents/* https://canarycontents.ravenburst.com/:splat 302
