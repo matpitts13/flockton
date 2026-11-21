@@ -9,12 +9,12 @@ Free, open-source Windows apps for small online sellers (TikTok Shop, Etsy, eBay
 | Tool | What it does | Status |
 | --- | --- | --- |
 | [Pigeonslip](https://github.com/matpitts13/pigeonslip) | Shipping labels at 4 × 6 in, two to a letter page | Released |
-| [Robin](https://github.com/matpitts13/flockton-robin) | Thank-you stickers and package inserts, for sticker sheets, cardstock or a Cricut | Released ([robin.ravenburst.com](https://robin.ravenburst.com)) |
-| Weaverbird | Packing slips and invoices from order exports | Planned |
-| Magpie | SKU and barcode labels | Planned |
-| Egret | Product-photo cleanup | Planned |
-| Nuthatch | Seller expense and receipt tracker | Planned |
-| Kiwi | Ingredient labels | Planned |
+| [Thankfinch](https://github.com/matpitts13/thankfinch) | Thank-you stickers and package inserts, for sticker sheets, cardstock or a Cricut | Released ([thankfinch.ravenburst.com](https://thankfinch.ravenburst.com)) |
+| [Wrenslip](https://github.com/matpitts13/wrenslip) | Packing slips from TikTok Shop, Etsy, eBay or any order export | Released ([wrenslip.ravenburst.com](https://wrenslip.ravenburst.com)) |
+| Barcode labels (name to come) | SKU and barcode labels | Planned |
+| Photo cleanup (name to come) | Product-photo cleanup | Planned |
+| Expense tracker (name to come) | Seller expense and receipt tracker | Planned |
+| Ingredient labels (name to come) | Ingredient labels | Planned |
 
 This repo holds the Flockton website (`site/`). Deploy with `npx wrangler@4.160.0 deploy`.
 
