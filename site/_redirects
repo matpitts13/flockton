@@ -1,0 +1,12 @@
+# Short addresses for each tool: flock-ton.ravenburst.com/<tool> goes to the tool's own site.
+# 302 (not 301) so browsers don't cache them forever if a tool's site ever moves.
+/pigeonslip      https://pigeonslip.ravenburst.com/       302
+/pigeonslip/*    https://pigeonslip.ravenburst.com/:splat 302
+/thankfinch      https://thankfinch.ravenburst.com/       302
+/thankfinch/*    https://thankfinch.ravenburst.com/:splat 302
+/robin           https://thankfinch.ravenburst.com/       302
+/robin/*         https://thankfinch.ravenburst.com/:splat 302
+/wrenslip        https://wrenslip.ravenburst.com/         302
+/wrenslip/*      https://wrenslip.ravenburst.com/:splat   302
+/sparrowtag      https://sparrowtag.ravenburst.com/       302
+/sparrowtag/*    https://sparrowtag.ravenburst.com/:splat 302
