@@ -11,7 +11,7 @@ Free, open-source Windows apps for small online sellers (TikTok Shop, Etsy, eBay
 | [Pigeonslip](https://github.com/matpitts13/pigeonslip) | Shipping labels at 4 × 6 in, two to a letter page | Released |
 | [Thankfinch](https://github.com/matpitts13/thankfinch) | Thank-you stickers and package inserts, for sticker sheets, cardstock or a Cricut | Released ([thankfinch.ravenburst.com](https://thankfinch.ravenburst.com)) |
 | [Wrenslip](https://github.com/matpitts13/wrenslip) | Packing slips from TikTok Shop, Etsy, eBay or any order export | Released ([wrenslip.ravenburst.com](https://wrenslip.ravenburst.com)) |
-| Barcode labels (name to come) | SKU and barcode labels | Planned |
+| [Sparrowtag](https://github.com/matpitts13/sparrowtag) | Barcode and SKU labels on label sheets or a label printer | Released ([sparrowtag.ravenburst.com](https://sparrowtag.ravenburst.com)) |
 | Photo cleanup (name to come) | Product-photo cleanup | Planned |
 | Expense tracker (name to come) | Seller expense and receipt tracker | Planned |
 | Ingredient labels (name to come) | Ingredient labels | Planned |
