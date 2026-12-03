@@ -10,3 +10,7 @@
 /sparrowtag/*    https://sparrowtag.ravenburst.com/:splat 302
 /canarycontents   https://canarycontents.ravenburst.com/       302
 /canarycontents/* https://canarycontents.ravenburst.com/:splat 302
+/egretwhite       https://egretwhite.ravenburst.com/       302
+/egretwhite/*     https://egretwhite.ravenburst.com/:splat 302
+/tallyjay         https://tallyjay.ravenburst.com/         302
+/tallyjay/*       https://tallyjay.ravenburst.com/:splat   302

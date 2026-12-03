@@ -13,8 +13,8 @@ Free, open-source Windows apps for small online sellers (TikTok Shop, Etsy, eBay
 | [Wrenslip](https://github.com/matpitts13/wrenslip) | Packing slips from TikTok Shop, Etsy, eBay or any order export | Released ([wrenslip.ravenburst.com](https://wrenslip.ravenburst.com)) |
 | [Sparrowtag](https://github.com/matpitts13/sparrowtag) | Barcode and SKU labels on label sheets or a label printer | Released ([sparrowtag.ravenburst.com](https://sparrowtag.ravenburst.com)) |
 | [Canarycontents](https://github.com/matpitts13/canarycontents) | Cosmetic ingredient labels in the order the FDA requires, with net contents and the required business and contact lines | Released ([canarycontents.ravenburst.com](https://canarycontents.ravenburst.com)) |
-| Photo cleanup (name to come) | Product-photo cleanup | Planned |
-| Expense tracker (name to come) | Seller expense and receipt tracker | Planned |
+| [Egretwhite](https://github.com/matpitts13/egretwhite) | Product-photo cleanup in batches: white backdrop, fixed color, cropped and centered at marketplace sizes | Released ([egretwhite.ravenburst.com](https://egretwhite.ravenburst.com)) |
+| [Tallyjay](https://github.com/matpitts13/tallyjay) | Expense tracker: statement import, receipts, Schedule C categories and a tax-time export | Released ([tallyjay.ravenburst.com](https://tallyjay.ravenburst.com)) |
 
 This repo holds the Flockton website (`site/`). Deploy with `npx wrangler@4.160.0 deploy`.
 
