@@ -1,4 +1,4 @@
-# Short addresses for each tool: flock-ton.ravenburst.com/<tool> goes to the tool's own site.
+# Download links go through here so Cloudflare's request analytics can count clicks.
 # 302 (not 301) so browsers don't cache them forever if a tool's site ever moves.
 /pigeonslip      https://pigeonslip.ravenburst.com/       302
 /pigeonslip/*    https://pigeonslip.ravenburst.com/:splat 302
